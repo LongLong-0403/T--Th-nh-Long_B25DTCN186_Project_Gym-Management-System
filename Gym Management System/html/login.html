@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang đăng nhập</title>
+    <link rel="stylesheet" href="../css/login.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <form action="" id="formLogin">
+        <div class="container">
+            <h1>Đăng nhập</h1>
+            <div class="box">
+                <label for="email">Email</label>
+                <input type="email" id="email">
+                <span id="user-email-error" style="color: red; display: none;">Email không được để trống</span>
+            </div>
+
+            <div class="box">
+                <label for="password">Mật khẩu</label>
+                <input type="password" id="password">
+                <span id="password-error" style="color: red; display: none;">Mật khẩu không được để trống</span>
+            </div>
+            <span id="Error" style="color: red; display: none;">Email hoặc mật khẩu của bạn không đúng</span>
+
+            <div class="box">
+                <button type="submit">Đăng nhập</button>
+            </div>
+
+            <div class="inline">
+                <p>Chưa có tài khoản?</p>
+                <a href="./register.html">Đăng ký ngay</a>
+
+            </div>
+        </div>
+
+    </form>
+
+    <script src="../js/login.js"></script>
+</body>
+
+</html>

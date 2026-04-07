@@ -1,0 +1,57 @@
+ <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang đăng ký</title>
+    <link rel="stylesheet" href="../css/register.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    
+</head>
+
+<body>
+    <form id="formRegister" action="">
+        <div class="container">
+            <h1>Đăng ký tài khoản</h1>
+            <div class="box">
+                <label for="user-name">Họ và tên</label>
+                <input type="text" id="user-name">
+                <span id="user-name-error" style="color: red; display: none;">Tên không được để trống</span>
+            </div>
+            <div class="box">
+                <label for="user-email">Email</label>
+                <input type="email" id="user-email">
+                <span id="user-email-error" style="color: red; display: none;">Email không được để trống</span>
+            </div>
+            <div class="box">
+                <label for="user-password">Mật khẩu</label>
+                <input type="password" id="user-password">
+                <span id="password-error" style="color: red; display: none;">Mật khẩu không được để trống</span>
+            </div>
+
+            <div class="box">
+                <div class="box">
+                    <label for="user-confirm-password">Xác nhận mật khẩu</label>
+                    <input type="password" id="user-confirm-password">
+                    <span id="conPassword-error" style="color: red; display: none;">Xác nhận mật khẩu không được để
+                        trống</span>
+                </div>
+                <button type="submit" >Đăng ký</button>
+                 <div id="toastBox"></div>
+            </div>
+
+            <div class="inline">
+                <p>Đã có tài khoản?</p>
+                <a href="./login.html">Đăng nhập ngay</a>
+
+            </div>
+        </div>
+    </form>
+
+    <script src="../js/register.js"></script>
+</body>
+
+</html>

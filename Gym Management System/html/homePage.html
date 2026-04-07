@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang chủ</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../css/homePage.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+</head>
+
+<body>
+
+    <div class="header">
+        <div class="inline">
+            <h2>GYM MANAGEMENT</h2>
+            <div class="box" >
+                <a href="" id="homePage">Trang chủ</a>
+                <a href="../html/adminPage_Service.html" id="adminPage" style="display: none;">Trang quản lý</a>
+                <a href="../html/bookingPage.html" id="bookingPage">Lịch tập</a>
+                <a href="" id="logoutLink" onclick="confirmLogout(event)">Đăng xuất</a>
+                <div  id="displayName">
+                    <h2 id="nameUserLogin">Tên user</h2>
+                </div>
+
+
+            </div>
+        </div>
+
+    </div>
+
+    <div class="main">
+
+        <div class="section-one">
+            <img src="https://bizweb.dktcdn.net/100/011/344/files/tac-dung-cua-yoga.webp?v=1680778752047" alt="">
+            <div class="text">
+                <h1>Welcome to Our Gym</h1>
+                <h2>Transform Your Body, Transform Your Life</h2>
+                <button>Bắt đầu ngay</button>
+            </div>
+            <div class="card-confirm" id="card-confirm">
+                <h6>Bạn có xác nhận muốn đăng xuất?</h6>
+                <div class="box">
+                    <button class="btn1" id="btn1" onclick="logout(event)">Đăng xuất</button>
+                    <button class="btn2" onclick="cancel(event)" id="btn2">Hủy</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-two" id="section-two">
+            <h2>Các lớp học</h2>
+            
+        </div>
+
+
+    </div>
+
+    <div class="footer">
+        <div class="container">
+            <div class="box">
+                <h3>Về chúng tôi</h3>
+                <p>Gym Management - Nơi bạn bắt đầu hành</p>
+                <p>trình fitness của mình với các trang</p>
+                <p>thiết bị hiện đại và đội ngũ huấn luyện</p>
+                <p>viên chuyên nghiệp.</p>
+            </div>
+
+            <div class="box">
+                <h3>Liên hệ</h3>
+                <p>Email: contact@gym.com</p>
+                <p>Phone: (123) 456-7890</p>
+                <p>Địa chỉ: 123 Đường ABC, Quận XYZ</p>
+            </div>
+
+            <div class="box">
+                <h3>Theo dõi chúng tôi</h3>
+                <a href="">Facebook</a>
+                <a href="">Instagram</a>
+                <a href="">Twitter</a>
+
+            </div>
+
+
+        </div>
+        <p>© 2024 Gym Management. All rights reserved.</p>
+    </div>
+
+    <script src="../js/homePage.js"></script>
+</body>
+
+</html>

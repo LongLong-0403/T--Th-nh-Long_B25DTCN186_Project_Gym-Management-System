@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang đặt lịch</title>
+    <link rel="stylesheet" href="../css/bookingPage.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="header">
+        <div class="inline">
+            <h2>GYM MANAGEMENT</h2>
+            <div class="box">
+                <a href="../html/homePage.html">Trang chủ</a>
+                <a href="">Lịch tập</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="main" id="main">
+        <div class="container">
+            <div class="inline">
+                <h1>Quản lý lịch tập</h1>
+                <button id="schedule" type="submit" onclick="scheduleBooking()">Đặt lịch mới</button>
+
+            </div>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Lớp học</th>
+                            <th>Ngày tập</th>
+                            <th>Khung giờ</th>
+                            <th>Họ tên</th>
+                            <th>Email</th>
+                            <th>Thao tác</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tbody-text">
+                        <tr>
+                            <td>Yoga</td>
+                            <td>Thứ 2</td>
+                            <td>18:00 - 19:00</td>
+                            <td>Nguyễn Văn A</td>
+                            <td>a@gmail.com</td>
+                            <td style="display: flex; ">
+                                <button style="color: blue;">Sửa</button>
+                                <button style="color: red; margin-left: 10px;">Xóa</button>
+                            </td>
+                        </tr>
+
+
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- form xasc nhaanj  -->
+    <div class="card" id="card">
+        <h4 id="form-title">Đặt lịch ngay</h4>
+        <div class="inline">
+            <span>Lớp học</span>
+            <select name="Lớp học" id="class-name">
+                <option value="" disabled selected>Chọn lớp học</option>
+                <option value="GYM">GYM</option>
+                <option value="YOGA">YOGA</option>
+                <option value="ZUMBA">ZUMBA</option>
+            </select>
+        </div>
+        <div class="inline">
+            <span>Ngày tập</span>
+            <input type="date" id="date">
+        </div>
+        <div class="inline">
+            <span>Khung giờ</span>
+            <select id="time">
+                <option value="" disabled selected>Chọn Khung giờ</option>
+                <option value="06:30-09:30">06:30-09:30</option>
+                <option value="13:00-16:00">13:00-16:00</option>
+                <option value="17:00-20:00">17:00-20:00</option>
+            </select>
+        </div>
+        <span id="error" style="color: red; display: none">Không được để trống</span>
+        <div class="btn">
+            <button class="btn1" id="cancel" onclick="cancel()">Hủy</button>
+            <button class="btn2" onclick="addSchedule()" id="submit-btn">Thêm</button>
+        </div>
+    </div>
+
+    <div id="pagination-container" class="pagination-container"></div>
+    <script src="../js/bookingPage.js"></script>
+</body>
+
+</html>

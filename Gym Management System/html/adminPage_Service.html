@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang quản lý dịch vụ</title>
+    <link rel="stylesheet" href="../css/adminPage_Service.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="dashBoard">
+        <h2>Admin Dashboard</h2>
+        <div class="col">
+            <a href="../html/adminPage_Statistical.html">Quản lý lịch</a>
+            <a href=""  class="note">Quản lý dịch vụ</a>
+            <a href="../html/homePage.html">Trang chủ</a>
+            <a href="" style="color: #F87171;" onclick="confirmLogout(event)">Đăng xuất</a>
+        </div>
+    </div>
+    <div class="container">
+        <div class="inline">
+            <h1>Quản lý Dịch vụ</h1>
+            <button class="btn" onclick="displayService()">Thêm dịch vụ mới</button>
+        </div>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Tên dịch vụ</th>
+                        <th>Mô tả</th>
+                        <th>Hình ảnh</th>
+                        <th>Thao tác</th>
+                    </tr>
+                </thead>
+                <tbody id="tbody-text">
+                    <tr>
+                        <td>Gym</td>
+                        <td>Tập luyện cùng các thiết bị hiện đại</td>
+                        <td><img src="../img/d405a43c2e91df2b44cac686ac97525ce247c5b6.jpg" alt=""></td>
+                        <td style="display: flex; ">
+                            <button style="color: blue;">Sửa</button>
+                            <button style="color: red; margin-left: 10px;">Xóa</button>
+                        </td>
+                    </tr>
+
+
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="card" id="card">
+        <h4>Sửa dịch vụ</h4>
+        <div class="inline">
+            <span>Tên dịch vụ</span>
+            <input type="text" id="class-name">
+        </div>
+        <div class="inline">
+            <span>Mô tả</span>
+            <textarea name="" id="describe" cols="10" rows="5"></textarea>
+        </div>
+        <div class="inline">
+            <span>URL hình ảnh</span>
+            <input type="text" id="img">
+        </div>
+        <span id="error" style="color: red; display: none">Không được để trống</span>
+        <div class="btn">
+            <button class="btn1" id="cancel" onclick="cancel()">Hủy</button>
+            <button class="btn2" onclick="addService()" id="btn2">Thêm</button>
+        </div>
+        <!-- chân trang -->
+
+    </div>
+    <div class="card-confirm" id="card-confirm" style="display:none;">
+        <h5>XÁC NHẬN XÓA</h5>
+        <h6>Bạn có chắc chắn muốn xóa dịch vụ này?</h6>
+        <div class="box">
+            <button onclick="deleteService()" class="btn1">Xóa</button>
+            <button onclick="cancelDelete()" class="btn2">Hủy</button>
+        </div>
+    </div>
+    <div class="card-confirm" id="card-logout" style="display: none;">
+        <h6>Bạn có xác nhận muốn đăng xuất?</h6>
+        <div class="box">
+            <button class="btn1" onclick="logout(event)">Đăng xuất</button>
+            <button class="btn2" onclick="cancelLogout(event)">Hủy</button>
+        </div>
+    </div>
+
+
+    <script src="../js/adminPage_Service.js"></script>
+</body>
+
+</html>
